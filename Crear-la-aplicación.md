@@ -14,7 +14,6 @@ Añadir carpeta node_modules a repositorio de github, siga las siguientes instru
 	Abra el archivo .gitignore y quite la línea de código /node_modules
 
 	Nota: Se recomienta que no la quite ya que ocupara muchos megas en el repositorio y además se pueden descargar 
-        todas las librerías ejecutando el 
-	comando npm install sobre la carpeta de la aplicación, ya que todas las dependencias estan declaradas en el 
-        archivo package.json
+        todas las librerías ejecutando el comando npm install sobre la carpeta de la aplicación, ya que todas las 
+        dependencias estan declaradas en el archivo package.json
 
