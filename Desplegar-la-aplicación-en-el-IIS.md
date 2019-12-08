@@ -52,10 +52,11 @@ Abra el Administrador de Internet Information Service (IIS) y realice las siguie
 	* Especifique un Nombre del sitio y seleccione la ruta del build
 	* De clic en conectar como e introduzca las credenciales del usuario Administrador
 	* Por último de clic en el botón Aceptar.
-	* Pruebe el sitio web dando clic derecho sobre el sitio web, después en Administrar sitio web y por último en examinar.
+	* Pruebe el sitio web dando clic derecho sobre el sitio web, después en Administrar sitio web y por último en 
+          examinar.
 
-Nota: Si desea cambiar el puerto del sitio web considere que podría hacer un cambio en los servicios en la clase startup.cs 
-y dentro del método configure en la línea de código app.UseCors para que el servicio pueda permitirle al sitio web utilizar 
-sus métodos.
+        Nota: Si desea cambiar el puerto del sitio web considere que podría hacer un cambio en los servicios en la clase 
+        startup.cs y dentro del método configure en la línea de código app.UseCors para que el servicio pueda permitirle 
+        al sitio web utilizar sus métodos.
 
 
