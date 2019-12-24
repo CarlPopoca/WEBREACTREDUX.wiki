@@ -49,7 +49,7 @@ otorguele control total a Usuarios, IIS_IUSRS y a Administradores.
 Abra el Administrador de Internet Information Service (IIS) y realice las siguientes acciones:
 	
 	* De clic derecho sobre Sitios y de clic en Agregar sitio web
-	* Especifique un Nombre del sitio y seleccione la ruta del build
+	* Especifique un nombre del sitio y seleccione la ruta del build
 	* De clic en conectar como e introduzca las credenciales del usuario Administrador
 	* Por último de clic en el botón Aceptar.
 	* Pruebe el sitio web dando clic derecho sobre el sitio web, después en Administrar sitio web y por último en 
